@@ -19,88 +19,90 @@
 8 }
 ```
 ```css
-.cartitem {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin: 0 20px;
-  margin-bottom: 20px;
-}
+10 .cartitem {
+11  display: flex;
+12  justify-content: space-between;
+13  align-items: center;
+14  margin: 0 20px;
+15  margin-bottom: 20px;
+16 }
 ```
 
 ```css
-.cartItemImg {
-  border-radius: 50%;
-  width: 50px;
-  height: 50px;
-  object-fit: cover;
-}
+18 .cartItemImg {
+19  border-radius: 50%;
+20  width: 50px;
+21  height: 50px;
+22  object-fit: cover;
+23 }
 ```
 ```css
-.cartItemDetail {
-  display: flex;
-  flex: 1;
-  padding: 0 20px;
-  flex-direction: column;
-}
+25 .cartItemDetail {
+26  display: flex;
+27  flex: 1;
+28  padding: 0 20px;
+29  flex-direction: column;
+30 }
 ```
 ```css
 /* Home Page */
 
-.home {
-  display: flex;
-}
+34 .home {
+35  display: flex;
+36 }
 ```
 
 ```css
 /* - The CSS selector targets a div element with a class name of filters.
  */
-.filters {
+38 .filters {
   /* - Sets the background color of the element to a dark blue color. The rgba function is used here to define the color with red, green, blue, and alpha (transparency) values. In this case, the RGB values are 3, 2, and 54, which represent a very dark blue color.
   */
-  background-color: rgba(3, 2, 54);
+39  background-color: rgba(3, 2, 54);
   /* - This sets the text color of the element to white, which will create a high contrast between the text and the dark blue background. */
-  color: white;
+40  color: white;
   /* - This sets the padding on all sides of the element to 20 pixels. Padding creates space between the content of the element and its border. */
-  padding: 20px;
+41  padding: 20px;
   /* - This sets the element to use a flexbox layout. Flexbox is a CSS layout model that makes it easy to align and distribute elements along a single row or column. */
-  display: flex;
+42  display: flex;
   /* - This sets the direction of the flex container to be column. This means that its child elements will be laid out vertically from top to bottom, instead of horizontally from left to right. */
-  flex-direction: column;
+43  flex-direction: column;
   /* - This sets the width of the element to be 20% of the width of its parent element. This means that the element will take up a relatively small amount of space on the page. */
-  width: 20%;
+44  width: 20%;
   /* - This sets the height of the element to be 86% of the viewport height. vh is a CSS unit that represents the height of the browser viewport, so this means that the element will be a fixed height relative to the height of the user's browser window. */
-  height: 86vh;
-}
+45  height: 86vh;
+46 }
 ```
+
 ```css
 /* - This class targets all the span components within the filter div to create padding at the bottom. */
-.filters > span {
-  padding-bottom: 20px;
-}
+48 .filters > span {
+49  padding-bottom: 20px;
+50 }
 ```
 
 ```css
 /* - This sets the size of the title of the page on the top left.*/
-.title {
-  font-size: 30px;
-}
+52 .title {
+53  font-size: 30px;
+54 }
 ```
 ```css
 /* The CSS selector that targets React Bootstrap 4 component with a class of productContainer. */
-.productContainer {
+56 .productContainer {
  /* - This sets the container's display property to flex. This means that the container's child elements will be positioned in a row by default */
-  display: flex;
+57  display: flex;
   /* - This sets the container's width to 78% of its parent element's width */
-  width: 78%;
+58  width: 78%;
   /* - This sets the padding around the container to 20px, creating some space between the container and other elements on the page. */
-  padding: 20px;
+59  padding: 20px;
  /* This sets the flex-wrap property to wrap, which means that child elements will wrap to the next row if there isn't enough space for them to fit on a single row. */
-  flex-wrap: wrap;
+60  flex-wrap: wrap;
   /* This sets the justify-content property to space-around, which distributes the child elements evenly along the main axis (in this case, the horizontal axis) with space between them. */
-  justify-content: space-around;
-}
+61  justify-content: space-around;
+62 }
 ```
+
 ```css
 /* The CSS selector targets a div element with a class name of products.*/
 .products {
@@ -112,50 +114,50 @@
 ```
 
 ```css
-.summary {
-  width: 30%;
-}
+69 .summary {
+70  width: 30%;
+71 }
 ```
 
 ```css
 /* Media Queries */ 
-@media (max-width: 771px) {
-  .filters {
-    width: 40%;
-    padding: 10px;
-    margin: 5px;
-  }
+74 @media (max-width: 771px) {
+75  .filters {
+76    width: 40%;
+77    padding: 10px;
+78    margin: 5px;
+78  }
 ```
 
 ```css
-  .filters > span {
-    font-size: 10px;
-  }
+81  .filters > span {
+82    font-size: 10px;
+83  }
 ```
 
 ```css
-  .title {
-    font-size: 18px !important;
-  }
+85  .title {
+86    font-size: 18px !important;
+87  }
 ```
 
 ```css
-  .productContainer {
-    width: 58%;
-    padding: 0;
-  }
+89  .productContainer {
+90    width: 58%;
+91    padding: 0;
+92  }
 ```
 
 ```css
-  .search {
-    display: none !important;
-  }
+94  .search {
+95    display: none !important;
+96  }
 ```
 
 ```css
-  .products {
-    width: 100%;
-  }
-}
+98  .products {
+99    width: 100%;
+100  }
+101 }
 
 ```
