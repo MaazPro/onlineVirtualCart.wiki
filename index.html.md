@@ -2,9 +2,6 @@
 
 ***
 
-```html
-    <div id="root"></div>
+```    
+<title>React Shopping Cart</title>
 ```
-tyhdtfh
-
-````
