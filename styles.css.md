@@ -26,26 +26,33 @@
   margin: 0 20px;
   margin-bottom: 20px;
 }
+```
 
+```css
 .cartItemImg {
   border-radius: 50%;
   width: 50px;
   height: 50px;
   object-fit: cover;
 }
-
+```
+```css
 .cartItemDetail {
   display: flex;
   flex: 1;
   padding: 0 20px;
   flex-direction: column;
 }
-
+```
+```css
 /* Home Page */
 
 .home {
   display: flex;
 }
+```
+
+```css
 /* - The CSS selector targets a div element with a class name of filters.
  */
 .filters {
@@ -65,14 +72,21 @@
   /* - This sets the height of the element to be 86% of the viewport height. vh is a CSS unit that represents the height of the browser viewport, so this means that the element will be a fixed height relative to the height of the user's browser window. */
   height: 86vh;
 }
+```
+```css
 /* - This class targets all the span components within the filter div to create padding at the bottom. */
 .filters > span {
   padding-bottom: 20px;
 }
+```
+
+```css
 /* - This sets the size of the title of the page on the top left.*/
 .title {
   font-size: 30px;
 }
+```
+```css
 /* The CSS selector that targets React Bootstrap 4 component with a class of productContainer. */
 .productContainer {
  /* - This sets the container's display property to flex. This means that the container's child elements will be positioned in a row by default */
@@ -86,7 +100,8 @@
   /* This sets the justify-content property to space-around, which distributes the child elements evenly along the main axis (in this case, the horizontal axis) with space between them. */
   justify-content: space-around;
 }
-
+```
+```css
 /* The CSS selector targets a div element with a class name of products.*/
 .products {
   /* Provides a horizontal width of 30% of the browser's width. */
@@ -94,11 +109,15 @@
   /* This places 10px of spaxing around the div. */
   margin: 10px;
 }
+```
 
+```css
 .summary {
   width: 30%;
 }
+```
 
+```css
 /* Media Queries */ 
 @media (max-width: 771px) {
   .filters {
@@ -106,24 +125,34 @@
     padding: 10px;
     margin: 5px;
   }
+```
 
+```css
   .filters > span {
     font-size: 10px;
   }
+```
 
+```css
   .title {
     font-size: 18px !important;
   }
+```
 
+```css
   .productContainer {
     width: 58%;
     padding: 0;
   }
+```
 
+```css
   .search {
     display: none !important;
   }
+```
 
+```css
   .products {
     width: 100%;
   }
