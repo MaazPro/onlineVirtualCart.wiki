@@ -1,13 +1,24 @@
+### Header class
+* This targets an HTML element with a class of "header".
+* Line 4:-
+   - This sets the display property of the element to "block". This means that the header will take up the full width of its container and start on a new line. 
+* Line 5:-
+    - This sets the text alignment of the header to "center". This will center any text inside the header element horizontally within the element.
+* Line 6:-
+   - This sets the font size of the header to 30 pixels. This will make the text inside the header larger and more prominent.
+* Line 7:-
+   - This sets a margin of 10 pixels above and below the header element. This will create some space around the header, making it more visually distinct from the surrounding content.
 ```css
 /* header styles */
 
-.header {
-  display: block;
-  text-align: center;
-  font-size: 30px;
-  margin: 10px 0;
-}
-
+3 .header {
+4  display: block;
+5  text-align: center;
+6  font-size: 30px;
+7  margin: 10px 0;
+8 }
+```
+```css
 .cartitem {
   display: flex;
   justify-content: space-between;
