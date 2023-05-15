@@ -1,5 +1,5 @@
 * React components are injected here with an id of root.
-`<!DOCTYPE html>
+```<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
@@ -18,4 +18,4 @@
     <noscript>You need to enable JavaScript to run this app.</noscript>
     <div id="root"></div>
   </body>
-</html>`
+</html>```
