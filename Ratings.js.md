@@ -1,30 +1,30 @@
 ```javascript
 // - Imports AiFillStar and AiOutlineStar from react-icons/ai library
-import { AiFillStar, AiOutlineStar } from "react-icons/ai";
+1 import { AiFillStar, AiOutlineStar } from "react-icons/ai";
 
 // - The rating component takes in 3 props rating, onClick and style.
 // - 
-const Rating = ({ rating, onClick, style }) => {
-  return (
-    <>
+3 const Rating = ({ rating, onClick, style }) => {
+4  return (
+5   <>
       {/* - The array represents the 5 stars. */}
-      {[...Array(5)].map((_, i) => (
+6      {[...Array(5)].map((_, i) => (
       //  - The onClick function is coming from the parent component which is the current state value.
-       <span key={i} onClick={() => onClick(i)} style={style}>
+7      <span key={i} onClick={() => onClick(i)} style={style}>
            {/*- If the rating is more than the current index (i) then render the filled star icon else render the unfilled star icon.  */}
-          {rating > i ? (
+8          {rating > i ? (
             // -Stars that are filled with color with a size of 15px.
-            <AiFillStar fontSize="15px" />
-          ) : (
+9            <AiFillStar fontSize="15px" />
+10          ) : (
             // -The unfilled stars with a size of 15px.
-            <AiOutlineStar fontSize="15px" />
-          )}
-        </span>
-      ))}
-    </>
-  );
-};
+11            <AiOutlineStar fontSize="15px" />
+12          )}
+13        </span>
+14      ))}
+15    </>
+16  );
+17};
 
-export default Rating;
+19 export default Rating;
 
 ```
