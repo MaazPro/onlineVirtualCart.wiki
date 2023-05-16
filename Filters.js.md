@@ -56,11 +56,11 @@
    - The productDispatch function is called with an action object as an argument. It dispatches an action of type "CLEAR_FILTERS" to update the state and clear the applied filters.
    - The text "Clear Filters" is placed within the Button component, which represents the label or content of the button.
 ```javascript
-// - Imports Button and Form from react-bootstrap
+
 1 import { Button, Form } from "react-bootstrap";
-// - Imports CartState  from Context.js
+
 2 import { CartState } from "../context/Context";
-// - Imports Rating  from Rating.js
+
 3 import Rating from "./Rating";
 
 5 const Filters = () => {
@@ -69,15 +69,11 @@
 8    productState: { byStock, byFastDelivery, sort, byRating },
 9  } = CartState();
 
-  // make state for rating
-
 13  return (
-    // - A root element div with a class name of filters which holds all the component that make up the filter option.
+    
 14    <div className="filters">
-      {/* This assigns the title class to "Filter Products"  text.*/}
 15      <span className="title">Filter Products</span>
 16      <span>
-        {/* - Radio button */}
 17        <Form.Check
 18          inline
 19          label="Ascending"
@@ -94,7 +90,6 @@
 30        />
 31      </span>
 32      <span>
-        {/* - Radio button */}
 33        <Form.Check
 34          inline
 35          label="Descending"
@@ -111,7 +106,6 @@
 46        />
 47      </span>
 48      <span>
-        {/* - Checkbox */}
 49        <Form.Check
 50          inline
 51          label="Include Out of Stock"
@@ -127,7 +121,6 @@
 61        />
 62      </span>
 63      <span>
-        {/* - Checkbox */}
 64        <Form.Check
 65          inline
 66         label="Fast Delivery Only"
@@ -143,10 +136,7 @@
 76       />
 77     </span>
 78    <span>
-        {/* This creates a label for the rating text with spacing on the right of 10. */}
 79        <label style={{ paddingRight: 10 }}>Rating: </label>
-        {/* - Rating component. 
-            - */}
 80        <Rating
 81          rating={byRating}
 82          onClick={(i) =>
@@ -158,8 +148,6 @@
 88          style={{ cursor: "pointer" }}
 89        />
 90      </span>
-      {/* - The button components which clears the selected filter option on the side panel.
-          - It has a background color of  rgb(66,69,90) and a border radius of 20px.*/}
 91      <Button
 92        style = {{backgroundColor: "rgb(66,69,90)", borderRadius: "20px" }}
 93        onClick={() =>
