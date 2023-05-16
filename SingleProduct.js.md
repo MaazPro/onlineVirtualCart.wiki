@@ -1,9 +1,48 @@
+### Description for codes of SingleProduct.js file
+* Line 1:-
+   - Imports Card and Button component from the react-bootstrap library.
+* Line 2:-
+   - Imports CarState component from Context.js file.
+* Line 3:-
+   - Imports the Rating component from Rating.js file.
+* Line 5 - 7:-
+   - This component will contain detail of a single product.
+   - The prop "prod" contains a single product. Product data is passed to from Home.js class. 
+* Line 12:-
+   - The root component that holds all the nested components of the product card.
+* Line 14:-
+   - Card.Body encapsulate all the details regarding the product except for the image.
+   - This subsection is displayed below the image.
+* Line 16:-
+   - This component renders the name of the product.
+* Line 17:-
+   - This component encapsulates product price, delivery time and star ratings.
+* Line 18:-
+   -  This span displays the product price
+* Line 19 - 23:-
+   - The if statement checks if the fast delivery option is true. 
+            If so it renders the "Fast Delivery text else it displays " days delivery" text. 
+* Line 24:-
+   - This component renders the ratings icons.
+* Line 27 - 39:-
+   - This components is rendered after the product has been added to the cart.
+   - It takes 1 prop. Variant prop turns the color to red.
+   -  style attribute adds a border radius of 20px which rounds its corners.
+
+* Line 40 - 45:-
+   - This component is rendered when the product is not in the cart.
+   - It's default appearance is blue therefore it has no variant.
+   - It's style attribute adds adds a background color of rgb(0,26,255).  
+* Line 47:-
+   - This property enabled when the product is not in stock. The value is coming from the following codes `inStock: faker.random.arrayElement([0, 3, 5, 6, 7])` from the Context.js file. The number in the array is selected at random. 
+* Line 49:-
+   - If statement that checks if the prodict is in stock. It displays "Out of Stock" when the condition is true and "Add to Cart" when the condition is false.
 ```javascript
-// - Imports Card and Button component from the react-bootstrap library.
+
 1 import { Card, Button } from "react-bootstrap";
-// - Imports CarState component from Context.js file.
+
 2 import { CartState } from "../context/Context";
-// - Imports the Rating component from Rating.js file.
+
 3 import Rating from "./Rating";
 
 // -This component will contain detail of a single product.
