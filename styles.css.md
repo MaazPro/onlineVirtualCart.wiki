@@ -124,9 +124,10 @@
 45  height: 86vh;
 46 }
 ```
-
+### span
+* Line 48 and 49:-
+   - This class targets all the span components within the filter div to create padding at the bottom.
 ```css
-/* - This class targets all the span components within the filter div to create padding at the bottom. */
 48 .filters > span {
 49  padding-bottom: 20px;
 50 }
@@ -185,7 +186,7 @@
 77    padding: 10px;
 78    margin: 5px;
 78  }
-
+ 
 81  .filters > span {
 82    font-size: 10px;
 83  }
