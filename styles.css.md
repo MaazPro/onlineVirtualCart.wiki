@@ -194,17 +194,17 @@
 ### Media Queries
 * Line 74:-
    - The @media rule is used to define a set of CSS styles to be applied when the specified media query is true, in this case, when the maximum width of the screen is 771 pixels.
-Line 75-78:-
+* Line 75-78:-
  - The .filters class is given a width of 40%, padding of 10px, and margin of 5px. This means that the filters section will take up less space on the screen and be more compact.
-Line 81-82:-
+* Line 81-82:-
  - The font size of the span element inside the .filters class is decreased to 10px. This is to make the text fit better in the smaller space.
-Line 85-87:-
+* Line 85-87:-
  - The font size of the .title class is increased to 18px and the !important keyword is added to override any other styles that may be applied to it. This is to make the title more prominent and easier to read on a smaller screen.
-Line 89-92:-
+* Line 89-92:-
   - The .productContainer class is given a width of 58% and padding of 0. This means that the product container will take up a larger percentage of the screen and the products will be more spread out.
-Line 94-96:-
+* Line 94-96:-
  - The .search class is given a display property of none and the !important keyword is added. This means that the search bar will be hidden on screens smaller than or equal to 771 pixels.
-Line 98-100:-
+* Line 98-100:-
  -The .products class is given a width of 100%. This means that the products will take up the full width of the screen on smaller screens.
 ```css
 /* Media Queries */ 
