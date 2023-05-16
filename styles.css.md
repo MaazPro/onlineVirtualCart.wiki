@@ -124,6 +124,11 @@
   margin: 10px;
 }
 ```
+### summary class
+* Line 69:-
+   - ".summary" is a CSS class selector that targets elements with a class of "summary".
+* Line 70:-
+   - "width: 30%;" sets the width of the element to 30% of its parent element's width.
 
 ```css
 69 .summary {
