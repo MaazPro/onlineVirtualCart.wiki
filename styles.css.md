@@ -162,7 +162,6 @@
 94  .search {
 95    display: none !important;
 96  }
-```
 
 98  .products {
 99    width: 100%;
