@@ -114,22 +114,24 @@
 61  justify-content: space-around;
 62 }
 ```
-
+### .products class
+* Line 64:-
+   - The CSS selector targets a div element with a class name of products.
+* Line 65:-
+   - Provides a horizontal width of 30% of the browser's width.
+* Line 66:-
+   - This places 10px of spaxing around the div.
 ```css
-/* The CSS selector targets a div element with a class name of products.*/
-.products {
-  /* Provides a horizontal width of 30% of the browser's width. */
-  width: 30%;
-  /* This places 10px of spaxing around the div. */
-  margin: 10px;
-}
+64 .products {
+65  width: 30%;
+66  margin: 10px;
+67 }
 ```
 ### summary class
 * Line 69:-
    - ".summary" is a CSS class selector that targets elements with a class of "summary".
 * Line 70:-
    - "width: 30%;" sets the width of the element to 30% of its parent element's width.
-
 ```css
 69 .summary {
 70  width: 30%;
@@ -144,34 +146,24 @@
 77    padding: 10px;
 78    margin: 5px;
 78  }
-```
 
-```css
 81  .filters > span {
 82    font-size: 10px;
 83  }
-```
-
-```css
 85  .title {
 86    font-size: 18px !important;
 87  }
-```
 
-```css
 89  .productContainer {
 90    width: 58%;
 91    padding: 0;
 92  }
-```
 
-```css
 94  .search {
 95    display: none !important;
 96  }
 ```
 
-```css
 98  .products {
 99    width: 100%;
 100  }
