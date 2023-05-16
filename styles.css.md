@@ -39,7 +39,17 @@
 15  margin-bottom: 20px;
 16 }
 ```
-
+### .carItemImg
+* Line 18:-
+   - ".cartItemImg" is a CSS class selector that targets elements with a class of "cartItemImg".
+* Line 19:-
+   - "border-radius: 50%;" sets the border radius of the element to 50%, which will make it circular in shape.
+* Line 20:-
+   - "width: 50px;" sets the width of the element to 50 pixels.
+* Line 21:-
+   - "height: 50px;" sets the height of the element to 50 pixels.
+* Line 22:-
+   - "object-fit: cover;" specifies how the image should be resized to fit within the specified dimensions. In this case, it will cover the entire area of the element, while maintaining its aspect ratio.
 ```css
 18 .cartItemImg {
 19  border-radius: 50%;
@@ -48,6 +58,17 @@
 22  object-fit: cover;
 23 }
 ```
+### .carItemDetail
+* Line 25:-
+   - ".cartItemDetail" This is a class selector used to target an element with the class name "cartItemDetail".
+* Line 26:-
+   - "display: flex;" This CSS property is used to create a flex container. It enables a flex context for all its direct children.
+* Line 27:-
+   - "flex: 1;" This is a shorthand property for setting the flex-grow, flex-shrink, and flex-basis properties. In this case, it sets the flex grow value to 1, which means the element will grow to take up available space.
+* Line 28:-
+   - "padding: 0 20px;" This sets the padding of the element to 0 on the top and bottom, and 20 pixels on the left and right.
+* Line 29:-
+   - "flex-direction: column;" This property sets the direction of the flex container to be in a column, which means the child elements will be stacked vertically.
 ```css
 25 .cartItemDetail {
 26  display: flex;
