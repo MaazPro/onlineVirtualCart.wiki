@@ -77,9 +77,13 @@
 29  flex-direction: column;
 30 }
 ```
+### .home class
+* Line 34:-
+   - It targets the home class.
+* Line 35:-
+   - The "display" property is set to "flex", which enables flexbox layout for the element and its children. Thus, any child elements of the "home" class will be laid out as flexible boxes, allowing them to be easily positioned and resized.
 ```css
 /* Home Page */
-
 34 .home {
 35  display: flex;
 36 }
