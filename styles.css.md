@@ -88,25 +88,39 @@
 35  display: flex;
 36 }
 ```
-
+### .filter class
+* Line 38:-
+   - The CSS selector targets a div element with a class name of filters.
+* Line 39:-
+   - Sets the background color of the element to a dark blue color. The rgba function is used here to define the color with red, green, blue, and alpha (transparency) values. In this case, the RGB values are 3, 2, and 54, which represent a very dark blue color.
+* Line 40:-
+   - This sets the text color of the element to white, which will create a high contrast between the text and the dark blue background.
+* Line 41:-
+   - This sets the padding on all sides of the element to 20 pixels. Padding creates space between the content of the element and its border.
+* Line 42:-
+   - This sets the element to use a flexbox layout. Flexbox is a CSS layout model that makes it easy to align and distribute elements along a single row or column.
+* Line 43:-
+   - This sets the direction of the flex container to be column. This means that its child elements will be laid out vertically from top to bottom, instead of horizontally from left to right.
+* Line 44-
+   - This sets the width of the element to be 20% of the width of its parent element. This means that the element will take up a relatively small amount of space on the page.
+* Line 45:-
+   - This sets the height of the element to be 86% of the viewport height. vh is a CSS unit that represents the height of the browser viewport, so this means that the element will be a fixed height relative to the height of the user's browser window.
 ```css
-/* - The CSS selector targets a div element with a class name of filters.
- */
+
 38 .filters {
-  /* - Sets the background color of the element to a dark blue color. The rgba function is used here to define the color with red, green, blue, and alpha (transparency) values. In this case, the RGB values are 3, 2, and 54, which represent a very dark blue color.
-  */
+
 39  background-color: rgba(3, 2, 54);
-  /* - This sets the text color of the element to white, which will create a high contrast between the text and the dark blue background. */
+ 
 40  color: white;
-  /* - This sets the padding on all sides of the element to 20 pixels. Padding creates space between the content of the element and its border. */
+
 41  padding: 20px;
-  /* - This sets the element to use a flexbox layout. Flexbox is a CSS layout model that makes it easy to align and distribute elements along a single row or column. */
+  
 42  display: flex;
-  /* - This sets the direction of the flex container to be column. This means that its child elements will be laid out vertically from top to bottom, instead of horizontally from left to right. */
+  
 43  flex-direction: column;
-  /* - This sets the width of the element to be 20% of the width of its parent element. This means that the element will take up a relatively small amount of space on the page. */
+  
 44  width: 20%;
-  /* - This sets the height of the element to be 86% of the viewport height. vh is a CSS unit that represents the height of the browser viewport, so this means that the element will be a fixed height relative to the height of the user's browser window. */
+  
 45  height: 86vh;
 46 }
 ```
