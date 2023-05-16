@@ -132,25 +132,39 @@
 49  padding-bottom: 20px;
 50 }
 ```
-
+### .title class
+* Line 52 and 53:-
+   - This sets the size of the title of the page on the top left.
 ```css
-/* - This sets the size of the title of the page on the top left.*/
 52 .title {
 53  font-size: 30px;
 54 }
 ```
+### .productContainer class
+* Line 56:-
+   - The CSS selector that targets React Bootstrap 4 component with a class of productContainer.
+* Line 57:-
+   - This sets the container's display property to flex. This means that the container's child elements will be positioned in a row by default.
+* Line 58:-
+   - This sets the container's width to 78% of its parent element's width.
+* Line 59:-
+   - This sets the padding around the container to 20px, creating some space between the container and other elements on the page.
+* Line 60:-
+   - This sets the flex-wrap property to wrap, which means that child elements will wrap to the next row if there isn't enough space for them to fit on a single row.
+* Line 61:-
+   - This sets the justify-content property to space-around, which distributes the child elements evenly along the main axis (in this case, the horizontal axis) with space between them.
+
 ```css
-/* The CSS selector that targets React Bootstrap 4 component with a class of productContainer. */
 56 .productContainer {
- /* - This sets the container's display property to flex. This means that the container's child elements will be positioned in a row by default */
+
 57  display: flex;
-  /* - This sets the container's width to 78% of its parent element's width */
+
 58  width: 78%;
-  /* - This sets the padding around the container to 20px, creating some space between the container and other elements on the page. */
+  
 59  padding: 20px;
- /* This sets the flex-wrap property to wrap, which means that child elements will wrap to the next row if there isn't enough space for them to fit on a single row. */
+
 60  flex-wrap: wrap;
-  /* This sets the justify-content property to space-around, which distributes the child elements evenly along the main axis (in this case, the horizontal axis) with space between them. */
+
 61  justify-content: space-around;
 62 }
 ```
