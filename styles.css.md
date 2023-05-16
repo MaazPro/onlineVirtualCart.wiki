@@ -9,7 +9,6 @@
 * Line 7:-
    - This sets a margin of 10 pixels above and below the header element. This will create some space around the header, making it more visually distinct from the surrounding content.
 ```css
-/* header styles */
 
 3 .header {
 4  display: block;
@@ -18,6 +17,19 @@
 7  margin: 10px 0;
 8 }
 ```
+### caritem class
+* Line 10:-
+   - ".cartitem" is a CSS class selector that targets elements with a class of "cartitem".
+* Line 11 :-
+    - "display:" flex; applies a CSS flexbox layout to the element, allowing the child elements to be easily positioned and aligned.
+* Line 12 :-
+   - "justify-content: space-between;" positions the child elements with equal space between them, pushing the first and last elements to the edges of the parent element.
+* Line 13 :-
+   - "align-items: center;" aligns the child elements vertically at the center of the parent element.
+* Line 14 :-
+   - "margin: 0 20px;" sets the margin on the top and bottom of the element to 0 and the margin on the left and right to 20 pixels.
+* Line 15 :-
+   - "margin-bottom: 20px;" sets the margin at the bottom of the element to 20 pixels.
 ```css
 10 .cartitem {
 11  display: flex;
