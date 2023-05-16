@@ -1,3 +1,60 @@
+### Code description of the Filters.js file
+
+* Line 1 - 3:-
+  - Imports Button and Form from react-bootstrap.
+  - Imports CartState  from Context.js.
+  - Imports Rating  from Rating.js
+* Line 5 - 9:-
+  - Functional component.
+  - "CartState" hook is used to access the necessary state and dispatch function related to products.
+  - productDispatch is the dispatch function used to update the state related to products.
+  - productState is an object that contains different state properties related to products, such as byStock, byFastDelivery, sort, and byRating.
+* Line 14:-
+  -  A root element div with a class name of filters which holds all the component that make up the filter option.
+* Line 15:-
+  - This assigns the title class to "Filter Products"  text.
+* Line 17 - 46:-
+  - Form.Check component of bootstrap 4 that is of type "radio" button.
+  - This is the radio button that is rendered on the left side nav.
+  - The name attribute is set "group1" for both radio. This ensures only 1 radio button gets selected.
+  - The first radio button represents the ascending option.
+  - The first radio button represents the descending option. 
+  - The onChange prop specifies the event handler function to be executed when the radio button's value changes.
+  - productDispatch function is called with an action object as an argument. It dispatches an action of type "SORT_BY_PRICE" and payload "lowToHigh" to update the state related to sorting.
+  - The checked prop determines whether the radio button is checked or not based on the sort value from the component's state.
+  - If sort is equal to "lowToHigh", the radio button will be checked, otherwise, it won't be checked.
+  - For the seconf Form.Check component or radio button If sort is equal to "highToLow", the radio button will be checked, otherwise, it won't be checked. 
+  - And if sort is equal to "highToLow", the radio button will be checked, otherwise, it won't be checked.
+* Line 79:-
+  - This creates a label for the rating text with spacing on the right of 10.
+* Line 49 - 76:-
+   - Checkboxes
+   - The Form.Check component is used to create the 2 checkboxes.
+   - The inline prop is used to display the checkbox inline with other elements.
+   - The label prop specifies the text to be displayed next to the checkbox.
+   - The name prop provides a name for the checkbox.
+   - The type prop is set to "checkbox" to indicate that this is a checkbox.
+   - The id prop assigns a unique identifier to the checkbox.
+   - The onChange prop specifies the event handler function to be executed when the checkbox value changes.
+   - In the first checkbox the productDispatch function is called with an action object as an argument. It dispatches an action of type "FILTER_BY_STOCK" to update the state related to filtering by stock.
+   - In the second checkbox productDispatch function is called with an action object as an argument. It dispatches an action of type "FILTER_BY_DELIVERY" to update the state related to filtering by fast delivery.
+   - The checked prop determines whether the checkbox is checked or not based on the byStock value from the component's state.
+* Line 79:-
+  - This creates a label for the rating text with spacing on the right of 10.
+* Line 80 - 89:-
+  - Rating component. 
+  - The rating prop is passed to the Rating component, which specifies the current rating value based on the             
+    byRating value from the component's state.
+  - The onClick prop specifies the event handler function to be executed when a rating is clicked.
+  - The productDispatch function is called with an action object as an argument. It dispatches an action of type "FILTER_BY_RATING" and payload of i + 1, where i represents the index of the clicked rating. It is assumed that the ratings start from 0, so i + 1 is used to provide a rating value starting from 1. 
+  - The style prop is used to apply inline CSS styles to the Rating component.
+  - The cursor: "pointer" style is applied to change the cursor appearance to a pointer when hovering over the Rating component, indicating that it is clickable.
+* Line 91 - 98:-
+   - The button components which clears the selected filter option on the side panel.
+   - It has a background color of  rgb(66,69,90) and a border radius of 20px.
+   - The onClick prop specifies the event handler function to be executed when the button is clicked.
+   - The productDispatch function is called with an action object as an argument. It dispatches an action of type "CLEAR_FILTERS" to update the state and clear the applied filters.
+   - The text "Clear Filters" is placed within the Button component, which represents the label or content of the button.
 ```javascript
 // - Imports Button and Form from react-bootstrap
 1 import { Button, Form } from "react-bootstrap";
