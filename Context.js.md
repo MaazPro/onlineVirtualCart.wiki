@@ -51,8 +51,9 @@
 1.      byFastDelivery (boolean): Indicates whether the products should be filtered by fast delivery availability.
 1.      byRating (number): Represents the minimum rating required for products to be included in the filter.
 1.      searchQuery (string): Represents the search query used to filter products based on a specific search term.
-  - The productState and productDispatch variables can be used within the component to access the state values and dispatch actions respectively.
-  - It's important to note that the productReducer function, which handles state 
+  
+    - The "productState" and "productDispatch" variables can be used within the component to access the state values and dispatch actions respectively.
+   - It's important to note that the productReducer function, which handles state 
 
 * Line :-
   - 
