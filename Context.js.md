@@ -51,7 +51,7 @@ const Context = ({ children }) => {
     searchQuery: "",
   });
 
-  console.log(productState);
+ // console.log(productState);
 
   return (
     // Sending state and dispatch through the component to the Reducer.js file.
