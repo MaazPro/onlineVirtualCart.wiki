@@ -24,9 +24,7 @@
   - If none of the above cases match, the default case is triggered, and the current state is returned unchanged.
   - The "productReducer" function is then exported and can be used in conjunction with the useReducer hook or any other state management approach in a React application.    
 ```javascript
-// - This 
-// - State is the current value assigned to the component. 
-// - The action is the condition, function or option passed to it by the user from an event. 
+
 1 export const cartReducer = (state, action) => {
 2  switch (action.type) {
 3    case "ADD_TO_CART":
