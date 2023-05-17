@@ -1,3 +1,5 @@
+### Description of code for the Reducer.js file
+
 ```javascript
 // - This 
 // - State is the current value assigned to the component. 
