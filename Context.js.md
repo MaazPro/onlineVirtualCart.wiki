@@ -1,48 +1,48 @@
 ```javascript
 //  - Imports createContext, useContext, useReducer from rect library.
 
-import { createContext, useContext, useReducer } from "react";
+1 import { createContext, useContext, useReducer } from "react";
 /*  - Imports faker from faker library.
     - faker is a JavaScript library used to generate fake data for testing and development purposes. 
     In React, faker can be used to generate random data to populate components such as forms, tables, or lists during the development process.
     - It was installed from terminal using the command "npm i faker". */
-import faker from "faker";
+2 import faker from "faker";
 // -Imports the cartReducer and productReducer from Reducers.js file.
-import { cartReducer, productReducer } from "./Reducers";
+3 import { cartReducer, productReducer } from "./Reducers";
 
 // - createContext is a method provided by the React library that is used to create a new context object. 
 // A context object in React is a way for components to share data without having to pass it down through multiple levels of nested components via props.
-const Cart = createContext();
+5 const Cart = createContext();
 // - This only renders 1 type of data therefore it will not display random data when data is called repeatedly.
-faker.seed(99);
+6 faker.seed(99);
 
 // - Children prop is coming from index.js .
-const Context = ({ children }) => {
+8 const Context = ({ children }) => {
   // - This creates an empty undefined array with a length of 20. 
-  const products = [...Array(20)].map(() => ({
+9 const products = [...Array(20)].map(() => ({
   //  - Assigning Id values to "id" from the database.
-    id: faker.datatype.uuid(),
+10   id: faker.datatype.uuid(),
   //  - Assigning product name values to "name" from commerce.
-    name: faker.commerce.productName(),
+11   name: faker.commerce.productName(),
   //  - Assigning price  values to "price" from commerce.
-    price: faker.commerce.price(),
+12   price: faker.commerce.price(),
   //  -  Assigning images  to "image" from random.
-    image: faker.random.image(),
+13   image: faker.random.image(),
   //  - Assigning a random element from the array to "inStock" property.
-    inStock: faker.random.arrayElement([0, 3, 5, 6, 7]),
+14   inStock: faker.random.arrayElement([0, 3, 5, 6, 7]),
   //  - Assigning true or false value from the database to "fastDelivery" property
-    fastDelivery: faker.datatype.boolean(),
+15   fastDelivery: faker.datatype.boolean(),
   //  - Assigning a random element from the array to "ratings" property.
-    ratings: faker.random.arrayElement([1, 2, 3, 4, 5]),
-  }));
+16   ratings: faker.random.arrayElement([1, 2, 3, 4, 5]),
+17  }));
   // - This project uses useReducer hook instead of useState hook as the latter would make state management more complex.
   // - cartReducer is used to change the state. It is coming from the "Reducers.js file ."
-  const [state, dispatch] = useReducer(cartReducer, {
+19  const [state, dispatch] = useReducer(cartReducer, {
     // - The products value is coming from the array declared previosly with a length of 20.
-    products: products,
+20   products: products,
   //  - cart property if assigned a value of 0 initialy as this value is what is displayed on the cart toggle button that shows the number of items selected.
-    cart: [],
-  });
+21   cart: [],
+22 });
 
   // - useReducer hook.
   /* -The first argument passed to "useReducer" is the "productReducer" function. This function is responsible for updating the state based on dispatched actions. It defines the state transitions for different actions.
@@ -59,33 +59,33 @@ const Context = ({ children }) => {
      - The productState and productDispatch variables can be used within the component to access the state values and dispatch actions respectively.
      - It's important to note that the productReducer function, which handles state 
   */
-  const [productState, productDispatch] = useReducer(productReducer, {
+24 const [productState, productDispatch] = useReducer(productReducer, {
     byStock: false,
     byFastDelivery: false,
     byRating: 0,
     searchQuery: "",
-  });
+ 29 });
 
  // console.log(productState);
 
-  return (
+33 return (
     // Sending state and dispatch through the component to the Reducer.js file.
-    <Cart.Provider value={{ state, dispatch, productState, productDispatch }}>
-      {children}
-    </Cart.Provider>
-  );
-};
+34    <Cart.Provider value={{ state, dispatch, productState, productDispatch }}>
+35      {children}
+36    </Cart.Provider>
+37  );
+38 };
 
-export const CartState = () => {
+40 export const CartState = () => {
   /*
     - useContext() is a hook that allows components to consume data from a context object created by the createContext() function. 
      It is a way to pass data down through the component tree without having to explicitly pass it through props.
   */
  /* - The Cart object was declared on line 14 and is assigned value on line 42.
   */
-  return useContext(Cart);
-};
+41  return useContext(Cart);
+42 };
 // Exports this file in order for the Reducer.js to import it.
-export default Context;
+44 export default Context;
 
 ```
