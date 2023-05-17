@@ -1,3 +1,44 @@
+### Code description for the file Context.js
+* Line 1:-
+  - Imports createContext, useContext, useReducer from rect library.
+* Line 2:-
+  - Imports faker from faker library.
+  - faker is a JavaScript library used to generate fake data for testing and development purposes. In React, faker can be used to generate random data to populate components such as forms, tables, or lists during the development process.
+  - It was installed from terminal using the command "npm i faker". 
+* Line 3:-
+  - Imports the cartReducer and productReducer from Reducers.js file.
+* Line 5:-
+  - "createContext" is a method provided by the React library that is used to create a new context object. 
+  - A context object in React is a way for components to share data without having to pass it down through multiple levels of nested components via props.
+* Line 6:-
+  - This only renders 1 type of data therefore it will not display random data when data is called repeatedly.
+6 faker.seed(99);
+* Line 8:-
+  - "children" prop is coming from index.js.
+* Line 9:-
+  - This creates an empty undefined array with a length of 20.
+* Line 10:-
+  - Assigning Id values to "id" from the database.
+* Line 11:-
+  - Assigning product name values to "name" from commerce.
+* Line 12:-
+  - Assigning price  values to "price" from commerce.
+* Line 13:-
+  - Assigning images  to "image" from random.
+* Line :-
+  - 
+* Line :-
+  - 
+* Line :-
+  - 
+* Line :-
+  - 
+* Line :-
+  - 
+* Line :-
+  - 
+* Line :-
+  - ddsf
 ```javascript
 //  - Imports createContext, useContext, useReducer from rect library.
 
