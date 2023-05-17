@@ -25,6 +25,35 @@
   - Assigning price  values to "price" from commerce.
 * Line 13:-
   - Assigning images  to "image" from random.
+* Line 14:-
+  - Assigning a random element from the array to "inStock" property.
+* Line 15:-
+  - Assigning true or false value from the database to "fastDelivery" property.
+* Line 16:-
+  - Assigning a random element from the array to "ratings" property.
+* Line 19:-
+  - This project uses useReducer hook instead of useState hook as the latter would make state management more complex.
+  - "cartReducer" is used to change the state. It is coming from the "Reducers.js file ." 
+* Line 20:-
+  - The products value is coming from the array declared previosly with a length of 20.
+* Line 21:-
+  - The "cart" property if assigned a value of 0 initialy as this value is what is displayed on the cart toggle button that shows the number of items selected.
+* Line 24 - 29:-
+  - useReducer hook.
+  - The first argument passed to "useReducer" is the "productReducer" function. This function is responsible for updating the state based on dispatched actions. It defines the state transitions for different actions.
+  - The second argument passed to "useReducer" is the initial state of the "productState" variable.
+  - The second argument passed to "useReducer" is the initial state of the "productState" variable.
+  - The "useReducer" hook returns an array with two elements: "productState" and "productDispatch".
+  - "productState" represents the current state managed by the reducer function.
+  - "productDispatch" is a function that allows dispatching actions to update the state.  
+  - The initial state for productState includes 4 properties.
+1.      byStock (boolean): Indicates whether the products should be filtered by stock availability.
+1.      byFastDelivery (boolean): Indicates whether the products should be filtered by fast delivery availability.
+1.      byRating (number): Represents the minimum rating required for products to be included in the filter.
+1.      searchQuery (string): Represents the search query used to filter products based on a specific search term.
+  - The productState and productDispatch variables can be used within the component to access the state values and dispatch actions respectively.
+  - It's important to note that the productReducer function, which handles state 
+
 * Line :-
   - 
 * Line :-
@@ -38,7 +67,19 @@
 * Line :-
   - 
 * Line :-
-  - ddsf
+  - 
+* Line :-
+  - 
+* Line :-
+  - 
+* Line :-
+  - 
+* Line :-
+  - 
+* Line :-
+  - 
+* Line :-
+  -  
 ```javascript
 //  - Imports createContext, useContext, useReducer from rect library.
 
