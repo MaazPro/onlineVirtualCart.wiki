@@ -1,6 +1,6 @@
 ### Description of code for the Reducer.js file
 
-* Line 1 -20:-
+* Line 1 - 20:-
    - The cartReducer function takes two parameters: "state" and "action".
    - "state" represents the current state of the application or component. 
    - "action" represents an object that contains information about the type of action to be performed and any additional data or payload associated with it.   
