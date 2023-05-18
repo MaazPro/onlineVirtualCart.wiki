@@ -11,7 +11,7 @@
    - Imports CartState defined in Context.js file.
 * Line 14:-
    - Imports styles.css file.
-* Line :-
+* Line 16 - 21:-
    - The CartState context hook is being used to access the 
      state and dispatch functions from the cart context.
    - The CartState hook returns an object that contains the state and dispatch functions for managing the cart state.
