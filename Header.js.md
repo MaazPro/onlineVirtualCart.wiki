@@ -1,20 +1,27 @@
 ### Description of Code for the file Header.js
 * Line 1:-
     - Imports the shopping cart icon from react-icons/fa.
-* Line :-
+* Line 2:-
+   - Imports the shopping cart icon from react-icons/ai.
+* Line 3 - 11:-
+   - Imports the components from the react bootstrap 4 library.
+* Line 12:-
+   - Imports the "Link" component and "useLocation" hook from react-router-dom.
+* Line 13:-
+   - Imports CartState defined in Context.js file.
+* Line 14:-
+   - Imports styles.css file.
+* Line 16 - 21:-
    -
 * Line :-
-   -
-* Line :-
-   -
-* Line :-
-   -
-* Line :-
-   -
-* Line :-
-   -
-* Line :-
-   - 
+   - The CartState context hook is being used to access the 
+     state and dispatch functions from the cart context.
+   - The CartState hook returns an object that contains the state and dispatch functions for managing the cart state.
+   - The object destructuring syntax is used to extract the "cart" property from the state object, as well as the "dispatch" 
+     and "productDispatch" functions.
+   - "cart" represents the current state of the cart.
+   - "dispatch" is a function used to dispatch actions to update the cart state.
+   - "productDispatch" is a separate dispatch function used for product-related actions.
 * Line :-
    -
 * Line :-
