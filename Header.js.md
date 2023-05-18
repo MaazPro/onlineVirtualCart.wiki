@@ -126,6 +126,6 @@ const Header = () => {
   );
 };
 
+// - Exports the Header file.
 export default Header;
-// 
 ```
