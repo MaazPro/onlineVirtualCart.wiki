@@ -20,12 +20,60 @@
    - "cart" represents the current state of the cart.
    - "dispatch" is a function used to dispatch actions to update the cart state.
    - "productDispatch" is a separate dispatch function used for product-related actions.
-* Line :-
-   -
-* Line :-
-   -
-* Line :-
-   -
+* Line 24:-
+   - Navbar components is a container which holds all the nested components that make up the top Navbar section.
+   - It is given 2 attributes. It has a height of 80 and background color of rgba(3, 2, 54).
+* Line 25:-
+   - Inside of the Navbar this container provides sufficient spacing on both sides and keeps the nested components aligned in the center
+* Line 26:-
+   - This component holds the "Online Virtual Cart" title on the top left of the Navbar.
+* Line 27:-
+   - This component holds the "Online Virtual Cart" title on the top. 
+* Line 30:-
+   - Search component which holds the "Form Control" component.
+* Line 31 - 43:-
+   - For textual form controls—like inputs and textareas  the FormControl component is used. It is a self closing tag. In this project it is used in place of input field.  
+   - FormControl adds some additional styles for general appearance, focus state, sizing, and more. */}
+   - It has a width of 500, border radius of 10px, backgroud color of  rgb(142,140,138) and text color of rgb(213,212,211). 
+   - It has a placeholder of with the value of "Search Products Here".
+   - It has a class name  "m-auto" which stands for margin-auto which is a bootstrap 4 class name. This creates equal spacing on both sides.
+* Line 46:-
+   - Nav component which holds all the components that make up the cart drop down option.
+* Line 47:-
+   - The basic Dropdown is composed of a wrapping Dropdown and inner <DropdownMenu>, and <DropdownToggle>. 
+   - It will aligned on the right.
+* Line 48:-
+   - By default the <Dropdown.Toggle> will render a Button component and accepts all the same props.  
+   - It has background color of rgb(6,199,25 and border radius of 10px.
+* Line 49:-
+   - This is the cart icon which is embedded in the button. It takes 2 attributes which define its color and size.
+* Line 50:-
+   - This pair tags display the amount of items in the cart.
+* Line 53 = 89:-
+   - The "<Dropdown.Menu>" component is part of a dropdown menu component, possibly from a UI library or custom 
+                implementation.
+   - The "style" prop is used to apply inline CSS styling to the "<Dropdown.Menu>" component, setting its minimum 
+                  width to 370 pixels.
+   - The conditional rendering is performed based on the length of the "cart" array. If the array is not empty 
+                "(cart.length > 0)" , the cart items and a "Go To Cart" button will be rendered. Otherwise, a message 
+                 indicating an empty cart will be displayed.  
+   - Within the conditional rendering, a loop "(cart.map())" is used to iterate over the items in the "cart" array 
+                 and render them individually.
+   - Each cart item is wrapped in a "<span>" element with the className "cartitem" and a unique "key" attribute set 
+                to the "prod.id".
+   - An "<img>" element is used to display the product image, sourced from the "prod.image" property. It has the 
+                className "cartItemImg" and an alt attribute set to the "prod.name". 
+   - A "<div>" element with the className "cartItemDetail" contains information about the product, such as its name 
+                and price.
+   - The product name is displayed within a "<span>" element, while the price (extracted from the "prod.price" 
+                property) is displayed with the "₹" symbol. 
+   - An "<AiFillDelete>" component (possibly an icon) is rendered with the ability to delete the corresponding 
+                product from the cart. The "onClick" event triggers a dispatch action to remove the product from the cart using 
+                the "REMOVE_FROM_CART" action type and the "prod" object as the payload.
+   - Below the cart items, a "<Link>" component is used to navigate to a "/cart" route when the "Go To Cart" button 
+                is clicked. The button itself is a "<Button>" component with custom styling applied through the "style" prop. 
+   - If the "cart" array is empty, a message stating "Cart is Empty!" is rendered within a "<span>" element with 
+                padding applied.
 * Line :-
    -
 * Line :-
