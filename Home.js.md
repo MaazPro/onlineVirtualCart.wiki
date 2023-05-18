@@ -11,69 +11,69 @@
 
 ```javascript
 // - Imports CartState from the Context.js file
-import { CartState } from "../context/Context";
+1 import { CartState } from "../context/Context";
 // - Imports Filters from Filter class.
-import Filters from "./Filters";
+2 import Filters from "./Filters";
 // - Imports SingleProducts component from the file SingleProduct.js
-import SingleProduct from "./SingleProduct";
+3 import SingleProduct from "./SingleProduct";
 
-const Home = () => {
-  const {
+5 const Home = () => {
+6  const {
      // - This state contains 2 states cart and products.   
     // - Destructuring it to extract products from the state. This prevents from using the dot operator to access the state values. 
-    state: { products },
+7    state: { products },
     // -Product states property values are extracted.
-    productState: { sort, byStock, byFastDelivery, byRating, searchQuery },
-  } = CartState();
+8    productState: { sort, byStock, byFastDelivery, byRating, searchQuery },
+9  } = CartState();
 
-  const transformProducts = () => {
-    let sortedProducts = products;
+11  const transformProducts = () => {
+12    let sortedProducts = products;
 
-    if (sort) {
-      sortedProducts = sortedProducts.sort((a, b) =>
-        sort === "lowToHigh" ? a.price - b.price : b.price - a.price
-      );
-    }
+14    if (sort) {
+15      sortedProducts = sortedProducts.sort((a, b) =>
+16        sort === "lowToHigh" ? a.price - b.price : b.price - a.price
+17      );
+18    }
 
-    if (!byStock) {
-      sortedProducts = sortedProducts.filter((prod) => prod.inStock);
-    }
+20    if (!byStock) {
+21      sortedProducts = sortedProducts.filter((prod) => prod.inStock);
+22    }
 
-    if (byFastDelivery) {
-      sortedProducts = sortedProducts.filter((prod) => prod.fastDelivery);
-    }
+24    if (byFastDelivery) {
+25      sortedProducts = sortedProducts.filter((prod) => prod.fastDelivery);
+26    }
 
-    if (byRating) {
-      sortedProducts = sortedProducts.filter(
-        (prod) => prod.ratings >= byRating
-      );
-    }
+28    if (byRating) {
+29      sortedProducts = sortedProducts.filter(
+30       (prod) => prod.ratings >= byRating
+31     );
+32   }
 
-    if (searchQuery) {
-      sortedProducts = sortedProducts.filter((prod) =>
-        prod.name.toLowerCase().includes(searchQuery)
-      );
-    }
+34    if (searchQuery) {
+35      sortedProducts = sortedProducts.filter((prod) =>
+36        prod.name.toLowerCase().includes(searchQuery)
+37      );
+38    }
 
-    return sortedProducts;
-  };
+40    return sortedProducts;
+41  };
 
-  return (
+43  return (
     // - Root class for home page content.
-    <div className="home">
+44    <div className="home">
       {/* - Filters is the sidebar component. */}
-      <Filters />
+45      <Filters />
       {/* - The div below holds all the products. */}
-      <div className="productContainer">
+46      <div className="productContainer">
         {transformProducts().map((prod) => (
           // - This component takes 2 props a single product and its id.
-          <SingleProduct prod={prod} key={prod.id} />
-        ))}
-      </div>
-    </div>
-  );
-};
+48          <SingleProduct prod={prod} key={prod.id} />
+49        ))}
+50      </div>
+51    </div>
+52  );
+53 };
 // - Exports the `Home` functional component.
-export default Home;
+55 export default Home;
 
 ```
