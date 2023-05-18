@@ -1,3 +1,5 @@
+### Description of Code for the file Header.js
+
 ```javascript
 // - Imports the shopping cart icon from react-icons/fa.
 1 import { FaShoppingCart } from "react-icons/fa";
