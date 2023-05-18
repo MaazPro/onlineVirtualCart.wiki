@@ -1,4 +1,16 @@
-* 
+* Line 1:-
+   - Imports CartState from the Context.js file
+* Line 2:-
+   - Imports Filters from Filter class.
+* Line 3:-
+   - Imports SingleProducts component from the file SingleProduct.js
+* Line 5:-
+   - Home functional component.
+* Line 7:-
+   - This state contains 2 states cart and products.   
+    - Destructuring it to extract products from the state. This prevents from using the dot operator to access the state values. 
+* Line 8:-
+   - Product states property values are extracted.
 * Line 11 - 41:-
    - Inside the function, a variable named `sortedProducts` is initialized with the value of the `products` array.
    - The function performs a series of transformations and filters on the `sortedProducts` array based on certain conditions.
@@ -8,8 +20,14 @@
    - The fourth condition checks if `byRating` has a truthy value. If it does, the `sortedProducts` array is filtered to include only the products with a ratings value greater than or equal to `byRating`.
    - The fifth condition checks if `searchQuery` has a value. If it does, the `sortedProducts` array is filtered to include only the products whose name (converted to lowercase) includes the `searchQuery` value.
    - Finally, the `transformProducts` function returns the `sortedProducts` array after all the transformations and filters have been applied.
-
-
+* Line 44:-
+   - Root class for home page content.
+* Line 45:-
+   - Filters is the sidebar component.
+* Line 46:-
+   - The div below holds all the products.
+* Line 48:-
+   - This component takes 2 props a single product and its id.
 ```javascript
 // - Imports CartState from the Context.js file
 1 import { CartState } from "../context/Context";
