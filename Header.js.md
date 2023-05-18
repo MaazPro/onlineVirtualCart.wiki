@@ -1,24 +1,24 @@
 ```javascript
 // - Imports the shopping cart icon from react-icons/fa.
-import { FaShoppingCart } from "react-icons/fa";
+1 import { FaShoppingCart } from "react-icons/fa";
 // - - Imports the shopping cart icon from react-icons/ai.
-import { AiFillDelete } from "react-icons/ai";
+2 import { AiFillDelete } from "react-icons/ai";
 // Imports the components from the react bootstrap 4 library.
-import {
-  Badge,
-  Button,
-  Container,
-  Dropdown,
-  FormControl,
-  Nav,
-  Navbar,
-} from "react-bootstrap";
+3 import {
+4  Badge,
+5  Button,
+6  Container,
+7  Dropdown,
+8  FormControl,
+9  Nav,
+10  Navbar,
+11 } from "react-bootstrap";
 // - Imports the "Link" component and "useLocation" hook from react-router-dom.
-import { Link, useLocation } from "react-router-dom";
+12 import { Link, useLocation } from "react-router-dom";
 // - Imports CartState defined in Context.js file.
-import { CartState } from "../context/Context";
+13 import { CartState } from "../context/Context";
 // - Imports styles.css file.
-import "./styles.css";
+14 import "./styles.css";
 
 /*
 - The CartState context hook is being used to access the state and dispatch functions from the cart context.
@@ -28,60 +28,60 @@ import "./styles.css";
 - "dispatch" is a function used to dispatch actions to update the cart state.
 - "productDispatch" is a separate dispatch function used for product-related actions.
 */
-const Header = () => {
-  const {
-    state: { cart },
-    dispatch,
-    productDispatch,
-  } = CartState();
+16 const Header = () => {
+17  const {
+18    state: { cart },
+19    dispatch,
+20    productDispatch,
+21  } = CartState();
 
-  return (
+23  return (
     // - Navbar components is a container which holds all the nested components that make up the top Navbar section.
     // - It is given 2 attributes. It has a height of 80 and background color of rgba(3, 2, 54).
-    <Navbar style={{ height: 80, backgroundColor: "rgba(3, 2, 54)" }}>
+24    <Navbar style={{ height: 80, backgroundColor: "rgba(3, 2, 54)" }}>
       {/* Inside of the Navbar this container provides sufficient spacing on both sides and keeps the nested components aligned in the center */}
-      <Container>
+25      <Container>
         {/* This component holds the "Online Virtual Cart" title on the top left of the Navbar */}
-        <Navbar.Brand>
+26        <Navbar.Brand>
           {/* The link components brings the user back to the homepage when clicked */}
-          <Link to="/"> <span style = {{color : "white"}}>Online Virtual Cart</span></Link>
-        </Navbar.Brand>
-        {useLocation().pathname.split("/")[1] !== "cart" && (
+27          <Link to="/"> <span style = {{color : "white"}}>Online Virtual Cart</span></Link>
+28        </Navbar.Brand>
+29        {useLocation().pathname.split("/")[1] !== "cart" && (
         // - Search component which holds the "Form Control" component.
-        <Navbar.Text className="search">
+30        <Navbar.Text className="search">
          {/* - For textual form controls—like inputs and textareas  the FormControl component is used. It is a self closing tag. In this project it is used in place of input field.  */}
          {/* - FormControl adds some additional styles for general appearance, focus state, sizing, and more. */}
          {/* - It has a width of 500, border radius of 10px, backgroud color of  rgb(142,140,138) and text color of rgb(213,212,211). 
              - It has a placeholder of with the value of "Search Products Here".
              - It has a class name  "m-auto" which stands for margin-auto which is a bootstrap 4 class name. This creates equal spacing on both sides.*/}
-            <FormControl
-              style={{ width: 500, borderRadius: "10px", backgroundColor: "rgb(142,140,138)" , color: "rgb(213,212,211)" }}
-              type="search"
-              placeholder="Search Products Here"
-              className="m-auto"
-              aria-label="Search"
-              onChange={(e) => {
-                productDispatch({
-                  type: "FILTER_BY_SEARCH",
-                  payload: e.target.value,
-                });
-              }}
-            />
-          </Navbar.Text>
-        )}
+31            <FormControl
+32              style={{ width: 500, borderRadius: "10px", backgroundColor: "rgb(142,140,138)" , color: "rgb(213,212,211)" }}
+33              type="search"
+34              placeholder="Search Products Here"
+35              className="m-auto"
+36              aria-label="Search"
+37              onChange={(e) => {
+38                productDispatch({
+39                  type: "FILTER_BY_SEARCH",
+40                  payload: e.target.value,
+41                });
+42              }}
+43            />
+44          </Navbar.Text>
+45        )}
         {/* - Nav component which holds all the components that make up the cart drop down option. */}
-        <Nav>
+46        <Nav>
          {/* - The basic Dropdown is composed of a wrapping Dropdown and inner <DropdownMenu>, and <DropdownToggle>. 
              - It will aligned on the right. */}
-          <Dropdown alignRight>
+47          <Dropdown alignRight>
               {/* - By default the <Dropdown.Toggle> will render a Button component and accepts all the same props.  
                   - It has background color of rgb(6,199,25 and border radius of 10px.*/}
-            <Dropdown.Toggle style={{ backgroundColor: "rgb(6,199,25)" , borderRadius: "10px"}}>
+48            <Dropdown.Toggle style={{ backgroundColor: "rgb(6,199,25)" , borderRadius: "10px"}}>
              {/* - This is the cart icon which is embedded in the button. It takes 2 attributes which define its color and size. */}
-              <FaShoppingCart color="white" fontSize="25px" />
+49              <FaShoppingCart color="white" fontSize="25px" />
               {/* This pair tags display the amount of items in the cart. */}
-              <Badge>{cart.length}</Badge>
-            </Dropdown.Toggle>
+50              <Badge>{cart.length}</Badge>
+51            </Dropdown.Toggle>
             {/* 
               - The "<Dropdown.Menu>" component is part of a dropdown menu component, possibly from a UI library or custom 
                 implementation.
@@ -108,49 +108,49 @@ const Header = () => {
               - If the "cart" array is empty, a message stating "Cart is Empty!" is rendered within a "<span>" element with 
                 padding applied.
               */}
-            <Dropdown.Menu style={{ minWidth: 370 }}>
-              {cart.length > 0 ? (
-                <>
-                  {cart.map((prod) => (
-                    <span className="cartitem" key={prod.id}>
-                      <img
-                        src={prod.image}
-                        className="cartItemImg"
-                        alt={prod.name}
-                      />
-                      <div className="cartItemDetail">
-                        <span>{prod.name}</span>
-                        <span>₹ {prod.price.split(".")[0]}</span>
-                      </div>
-                      <AiFillDelete
-                        fontSize="20px"
-                        style={{ cursor: "pointer" }}
-                        onClick={() =>
-                          dispatch({
-                            type: "REMOVE_FROM_CART",
-                            payload: prod,
-                          })
-                        }
-                      />
-                    </span>
-                  ))}
-                  <Link to="/cart">
-                    <Button style={{ width: "95%", margin: "0 10px", borderRadius: "20px" }}>
-                      Go To Cart
-                    </Button>
-                  </Link>
-                </>
-              ) : (
-                <span style={{ padding: 10 }}>Cart is Empty!</span>
-              )}
-            </Dropdown.Menu>
-          </Dropdown>
-        </Nav>
-      </Container>
-    </Navbar>
-  );
-};
+53            <Dropdown.Menu style={{ minWidth: 370 }}>
+54              {cart.length > 0 ? (
+55                <>
+56                  {cart.map((prod) => (
+57                    <span className="cartitem" key={prod.id}>
+58                      <img
+59                        src={prod.image}
+60                        className="cartItemImg"
+61                        alt={prod.name}
+62                      />
+63                      <div className="cartItemDetail">
+64                        <span>{prod.name}</span>
+65                        <span>₹ {prod.price.split(".")[0]}</span>
+66                      </div>
+67                      <AiFillDelete
+68                        fontSize="20px"
+69                        style={{ cursor: "pointer" }}
+70                        onClick={() =>
+71                          dispatch({
+72                            type: "REMOVE_FROM_CART",
+73                            payload: prod,
+74                          })
+75                        }
+76                      />
+77                    </span>
+78                  ))}
+79                  <Link to="/cart">
+80                    <Button style={{ width: "95%", margin: "0 10px", borderRadius: "20px" }}>
+81                      Go To Cart
+82                    </Button>
+83                  </Link>
+84                </>
+85              ) : (
+86                <span style={{ padding: 10 }}>Cart is Empty!</span>
+87              )}
+88            </Dropdown.Menu>
+89          </Dropdown>
+90        </Nav>
+91      </Container>
+92    </Navbar>
+93  );
+94 };
 
 // - Exports the Header file.
-export default Header;
+96 export default Header;
 ```
