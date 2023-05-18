@@ -1,4 +1,5 @@
-* Line :-
+* 
+* Line 11 - 41:-
    - Inside the function, a variable named `sortedProducts` is initialized with the value of the `products` array.
    - The function performs a series of transformations and filters on the `sortedProducts` array based on certain conditions.
    - The first condition checks if the `sort` variable exists. If it does, the `sortedProducts` array is sorted based on the value of sort. If sort is equal to "lowToHigh," the array is sorted in ascending order of price (`a.price` - `b.price`), otherwise, it is sorted in descending order (b.price - a.price).
