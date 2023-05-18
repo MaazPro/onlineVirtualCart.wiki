@@ -1,5 +1,7 @@
 ```javascript
+// - Imports the shopping cart icon from react-icons/fa.
 import { FaShoppingCart } from "react-icons/fa";
+// - - Imports the shopping cart icon from react-icons/ai.
 import { AiFillDelete } from "react-icons/ai";
 // Imports the components from the react bootstrap 4 library.
 import {
@@ -11,8 +13,11 @@ import {
   Nav,
   Navbar,
 } from "react-bootstrap";
+// - Imports the "Link" component and "useLocation" hook from react-router-dom.
 import { Link, useLocation } from "react-router-dom";
+// - Imports CartState defined in Context.js file.
 import { CartState } from "../context/Context";
+// - Imports styles.css file.
 import "./styles.css";
 
 /*
