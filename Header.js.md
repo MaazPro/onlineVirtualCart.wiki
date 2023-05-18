@@ -59,7 +59,7 @@
                  indicating an empty cart will be displayed.  
    -  Within the conditional rendering, a loop "(cart.map())" is used to iterate over the items in the "cart" array 
                  and render them individually.
-    - Each cart item is wrapped in a "<span>" element with the className `cartitem` and a unique `key` attribute set 
+    - Each cart item is wrapped in a `<span>` element with the className `cartitem` and a unique `key` attribute set 
                 to the `prod.id`.
     - An `<img>` element is used to display the product image, sourced from the`prod.image` property. It has the 
                 className "cartItemImg" and an alt attribute set to the "prod.name". 
@@ -71,7 +71,7 @@
     - An `<AiFillDelete>` component (possibly an icon) is rendered with the ability to delete the corresponding 
       product from the cart. The `onClick` event triggers a dispatch action to remove the product from the cart using 
       the "REMOVE_FROM_CART" action type and the "prod" object as the payload.
-    - Below the cart items, a "<Link>" component is used to navigate to a "/cart" route when the "Go To Cart" button 
+    - Below the cart items, a `<Link>` component is used to navigate to a `/cart` route when the "Go To Cart" button 
       is clicked. The button itself is a "<Button>" component with custom styling applied through the "style" prop. 
     - If the `cart` array is empty, a message stating "Cart is Empty!" is rendered within a "<span>" element with 
       padding applied.
