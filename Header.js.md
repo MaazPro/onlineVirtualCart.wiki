@@ -15,6 +15,14 @@ import { Link, useLocation } from "react-router-dom";
 import { CartState } from "../context/Context";
 import "./styles.css";
 
+/*
+- The CartState context hook is being used to access the state and dispatch functions from the cart context.
+- The CartState hook returns an object that contains the state and dispatch functions for managing the cart state.
+- The object destructuring syntax is used to extract the "cart" property from the state object, as well as the "dispatch" and "productDispatch" functions.
+- "cart" represents the current state of the cart.
+- "dispatch" is a function used to dispatch actions to update the cart state.
+- "productDispatch" is a separate dispatch function used for product-related actions.
+*/
 const Header = () => {
   const {
     state: { cart },
