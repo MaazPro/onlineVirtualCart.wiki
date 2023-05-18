@@ -49,7 +49,7 @@
    - This is the cart icon which is embedded in the button. It takes 2 attributes which define its color and size.
 * Line 50:-
    - This pair tags display the amount of items in the cart.
-* Line 53 = 89:-
+* Line 53 - 89:-
    - The "<Dropdown.Menu>" component is part of a dropdown menu component, possibly from a UI library or custom 
                 implementation.
    - The "style" prop is used to apply inline CSS styling to the "<Dropdown.Menu>" component, setting its minimum 
@@ -63,7 +63,7 @@
                 to the "prod.id".
    - An "<img>" element is used to display the product image, sourced from the "prod.image" property. It has the 
                 className "cartItemImg" and an alt attribute set to the "prod.name". 
-   - A "<div>" element with the className "cartItemDetail" contains information about the product, such as its name 
+   - A  "<div>" element with the className "cartItemDetail" contains information about the product, such as its name 
                 and price.
    - The product name is displayed within a "<span>" element, while the price (extracted from the "prod.price" 
                 property) is displayed with the "₹" symbol. 
