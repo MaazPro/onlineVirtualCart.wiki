@@ -1,3 +1,40 @@
+### Description of codes for the Cart.js file
+* Line :-
+ -
+* Line :-
+ -
+* Line 1:-
+ - Imports useEffect and useState hook.
+* Line 2:-
+ - Imports the necessary dependencies from React and React Bootstrap libraries.
+* Line 3:-
+ - Imports the specific icons from the "react-icons/ai" package.
+* Line 4:-
+ - Imports the `CartState` context from "../context/Context".
+* Line 5:-
+ - Imports the `Rating` component from "./Rating".
+* Line 5:-
+ -
+•	
+•	
+•	
+•	
+In the `Cart` component:
+•	Destructuring the `cart` state and `dispatch` function from the `CartState` context using object destructuring.
+•	Defining a `total` state variable using the `useState` hook.
+•	Using the `useEffect` hook to calculate the total by iterating over the cart array and updating the `total` state whenever the `cart` array changes.
+•	Rendering the JSX elements inside a div with the class name "home".
+•	Inside the `productContainer` div:-
+•	Rendering a ListGroup component to display the list of items in the cart.
+•	Mapping over the cart array and rendering a ListGroup.Item for each item.
+•	Within each `ListGroup.Item`, displaying the image, name, price, rating, quantity selection, and a delete button for each item.
+•	The quantity selection is a `Form.Control` component with a dropdown select box, allowing the user to change the quantity of the item.
+•	The delete button triggers the "REMOVE_FROM_CART" action when clicked.
+•	Outside the `productContainer` div:-
+•	Rendering a `div` with the class name "filters summary".
+•	Displaying the subtotal count and total price of the items in the cart.
+•	Rendering a "Proceed to Checkout" button that is disabled if the cart is empty.
+The `Cart` component is exported as the default export of the module.
 
 ```javascript
 1 import { useEffect, useState } from "react";
