@@ -64,8 +64,8 @@
     - An "<img>" element is used to display the product image, sourced from the "prod.image" property. It has the 
                 className "cartItemImg" and an alt attribute set to the "prod.name". 
 
-    - A "<div>" element with the className "cartItemDetail" contains information about the product, such as its name 
-                and price.
+    - A '<div>' element with the className "cartItemDetail" contains information about the product, such as its name and price.
+
     - The product name is displayed within a "<span>" element, while the price (extracted from the "prod.price" 
                 property) is displayed with the "₹" symbol. 
     - An "<AiFillDelete>" component (possibly an icon) is rendered with the ability to delete the corresponding 
