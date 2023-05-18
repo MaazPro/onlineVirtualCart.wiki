@@ -33,7 +33,7 @@
    - Search component which holds the "Form Control" component.
 * Line 31 - 43:-
    - For textual form controls—like inputs and textareas  the FormControl component is used. It is a self closing tag. In this project it is used in place of input field.  
-   - FormControl adds some additional styles for general appearance, focus state, sizing, and more. */}
+   - FormControl adds some additional styles for general appearance, focus state, sizing, and more.
    - It has a width of 500, border radius of 10px, backgroud color of  rgb(142,140,138) and text color of rgb(213,212,211). 
    - It has a placeholder of with the value of "Search Products Here".
    - It has a class name  "m-auto" which stands for margin-auto which is a bootstrap 4 class name. This creates equal spacing on both sides.
