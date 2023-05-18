@@ -73,7 +73,7 @@ const Home = () => {
     </div>
   );
 };
-// - Exports the Home.js file.
+// - Exports the `Home` functional component.
 export default Home;
 
 ```
