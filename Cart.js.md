@@ -1,89 +1,90 @@
+
 ```javascript
-import { useEffect, useState } from "react";
-import { Button, Col, Form, Image, ListGroup, Row } from "react-bootstrap";
-import { AiFillDelete } from "react-icons/ai";
-import { CartState } from "../context/Context";
-import Rating from "./Rating";
+1 import { useEffect, useState } from "react";
+2 import { Button, Col, Form, Image, ListGroup, Row } from "react-bootstrap";
+3 import { AiFillDelete } from "react-icons/ai";
+4 import { CartState } from "../context/Context";
+5 import Rating from "./Rating";
 
-const Cart = () => {
-  const {
-    state: { cart },
-    dispatch,
-  } = CartState();
-  const [total, setTotal] = useState();
+7 const Cart = () => {
+8  const {
+9    state: { cart },
+10    dispatch,
+11  } = CartState();
+12  const [total, setTotal] = useState();
 
-  useEffect(() => {
-    setTotal(
-      cart.reduce((acc, curr) => acc + Number(curr.price) * curr.qty, 0)
-    );
-  }, [cart]);
+14  useEffect(() => {
+15    setTotal(
+16      cart.reduce((acc, curr) => acc + Number(curr.price) * curr.qty, 0)
+17    );
+18  }, [cart]);
 
-  return (
-    <div className="home">
-      <div className="productContainer">
-        <ListGroup>
-          {cart.map((prod) => (
-            <ListGroup.Item key={prod.id}>
-              <Row>
-                <Col md={2}>
-                  <Image src={prod.image} alt={prod.name} fluid rounded />
-                </Col>
-                <Col md={2}>
-                  <span>{prod.name}</span>
-                </Col>
-                <Col md={2}>₹ {prod.price}</Col>
-                <Col md={2}>
-                  <Rating rating={prod.ratings} />
-                </Col>
-                <Col md={2}>
-                  <Form.Control
-                    as="select"
-                    value={prod.qty}
-                    onChange={(e) =>
-                      dispatch({
-                        type: "CHANGE_CART_QTY",
-                        payload: {
-                          id: prod.id,
-                          qty: e.target.value,
-                        },
-                      })
-                    }
-                  >
-                    {[...Array(prod.inStock).keys()].map((x) => (
-                      <option key={x + 1}>{x + 1}</option>
-                    ))}
-                  </Form.Control>
-                </Col>
-                <Col md={2}>
-                  <Button
-                    type="button"
-                    variant="light"
-                    onClick={() =>
-                      dispatch({
-                        type: "REMOVE_FROM_CART",
-                        payload: prod,
-                      })
-                    }
-                  >
-                    <AiFillDelete fontSize="20px" />
-                  </Button>
-                </Col>
-              </Row>
-            </ListGroup.Item>
-          ))}
-        </ListGroup>
-      </div>
-      <div className="filters summary">
-        <span className="title">Subtotal ({cart.length}) items</span>
-        <span style={{ fontWeight: 700, fontSize: 20 }}>Total: ₹ {total}</span>
-        <Button type="button" disabled={cart.length === 0} style = {{borderRadius: "20px"}}>
-          Proceed to Checkout
-        </Button>
-      </div>
-    </div>
-  );
-};
+20  return (
+21    <div className="home">
+22      <div className="productContainer">
+23        <ListGroup>
+24          {cart.map((prod) => (
+25            <ListGroup.Item key={prod.id}>
+26              <Row>
+27                <Col md={2}>
+28                  <Image src={prod.image} alt={prod.name} fluid rounded />
+29                </Col>
+30                <Col md={2}>
+31                  <span>{prod.name}</span>
+32                </Col>
+33                <Col md={2}>₹ {prod.price}</Col>
+34                <Col md={2}>
+35                  <Rating rating={prod.ratings} />
+36                </Col>
+37                <Col md={2}>
+38                  <Form.Control
+39                    as="select"
+40                    value={prod.qty}
+41                    onChange={(e) =>
+42                      dispatch({
+43                        type: "CHANGE_CART_QTY",
+44                        payload: {
+45                          id: prod.id,
+46                          qty: e.target.value,
+47                        },
+48                      })
+49                    }
+50                  >
+51                    {[...Array(prod.inStock).keys()].map((x) => (
+52                      <option key={x + 1}>{x + 1}</option>
+53                    ))}
+54                  </Form.Control>
+55                </Col>
+56                <Col md={2}>
+57                  <Button
+58                    type="button"
+59                    variant="light"
+60                    onClick={() =>
+61                      dispatch({
+62                        type: "REMOVE_FROM_CART",
+63                        payload: prod,
+64                      })
+65                    }
+66                  >
+67                    <AiFillDelete fontSize="20px" />
+68                  </Button>
+69                </Col>
+70              </Row>
+71            </ListGroup.Item>
+72          ))}
+73        </ListGroup>
+74      </div>
+75      <div className="filters summary">
+76        <span className="title">Subtotal ({cart.length}) items</span>
+77        <span style={{ fontWeight: 700, fontSize: 20 }}>Total: ₹ {total}</span>
+78        <Button type="button" disabled={cart.length === 0} style = {{borderRadius: "20px"}}>
+79          Proceed to Checkout
+80        </Button>
+81      </div>
+82    </div>
+83  );
+84 };
 
-export default Cart;
+86 export default Cart;
 
 ```
