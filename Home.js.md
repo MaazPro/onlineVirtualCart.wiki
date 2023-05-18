@@ -1,3 +1,5 @@
+### Documentation for the code of the file Home.js
+
 * Line 1:-
    - Imports CartState from the Context.js file
 * Line 2:-
@@ -29,19 +31,18 @@
 * Line 48:-
    - This component takes 2 props a single product and its id.
 ```javascript
-// - Imports CartState from the Context.js file
+
 1 import { CartState } from "../context/Context";
-// - Imports Filters from Filter class.
+
 2 import Filters from "./Filters";
-// - Imports SingleProducts component from the file SingleProduct.js
+
 3 import SingleProduct from "./SingleProduct";
 
 5 const Home = () => {
 6  const {
-     // - This state contains 2 states cart and products.   
-    // - Destructuring it to extract products from the state. This prevents from using the dot operator to access the state values. 
+
 7    state: { products },
-    // -Product states property values are extracted.
+   
 8    productState: { sort, byStock, byFastDelivery, byRating, searchQuery },
 9  } = CartState();
 
@@ -78,21 +79,21 @@
 41  };
 
 43  return (
-    // - Root class for home page content.
+   
 44    <div className="home">
-      {/* - Filters is the sidebar component. */}
+      
 45      <Filters />
-      {/* - The div below holds all the products. */}
+      
 46      <div className="productContainer">
         {transformProducts().map((prod) => (
-          // - This component takes 2 props a single product and its id.
+          
 48          <SingleProduct prod={prod} key={prod.id} />
 49        ))}
 50      </div>
 51    </div>
 52  );
 53 };
-// - Exports the `Home` functional component.
+
 55 export default Home;
 
 ```
